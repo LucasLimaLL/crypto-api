@@ -1,0 +1,178 @@
+{
+  "communities": {
+    "0": [
+      "handler_errorbody",
+      "handler_handler",
+      "handler_handler_handle",
+      "handler_handler_handledaily",
+      "handler_handler_handlepuzzle",
+      "internal_handler_handler",
+      "internal_handler_handler_go_context",
+      "internal_handler_handler_jsonresponse",
+      "request",
+      "response"
+    ],
+    "1": [
+      "client",
+      "cmd_lambda_main",
+      "cmd_lambda_main_main",
+      "internal_handler_handler_new",
+      "internal_puzzle_generator",
+      "internal_puzzle_generator_newgenerator",
+      "puzzle_generator"
+    ],
+    "2": [
+      "internal_puzzle_cipher",
+      "internal_puzzle_cipher_apply",
+      "internal_puzzle_cipher_buildmapping",
+      "internal_puzzle_cipher_creditsfor",
+      "internal_puzzle_cipher_encode",
+      "internal_puzzle_cipher_pickrevealed",
+      "internal_puzzle_cipher_reversemapping"
+    ],
+    "3": [
+      "internal_puzzle_cipher_test",
+      "internal_puzzle_cipher_test_testdifficultyrevealcount",
+      "internal_puzzle_cipher_test_testencodedecodescorrectly",
+      "internal_puzzle_cipher_test_testnoselfmapping",
+      "internal_puzzle_cipher_test_testspacespreserved",
+      "t"
+    ],
+    "4": [
+      "internal_puzzle_generator_go_context",
+      "internal_puzzle_model",
+      "puzzle_difficulty",
+      "puzzle_generator_daily",
+      "puzzle_generator_generate",
+      "puzzle_puzzle"
+    ],
+    "5": [
+      "internal_handler_types"
+    ],
+    "6": [
+      "pkg_github_com_lucaslima_crypto_api"
+    ]
+  },
+  "cohesion": {
+    "0": 0.4444444444444444,
+    "1": 0.38095238095238093,
+    "2": 0.5238095238095238,
+    "3": 0.5333333333333333,
+    "4": 0.5333333333333333,
+    "5": 1.0,
+    "6": 1.0
+  },
+  "gods": [
+    {
+      "id": "internal_puzzle_cipher_encode",
+      "label": "Encode()",
+      "degree": 13
+    },
+    {
+      "id": "puzzle_generator",
+      "label": "Generator",
+      "degree": 7
+    },
+    {
+      "id": "puzzle_difficulty",
+      "label": "Difficulty",
+      "degree": 7
+    },
+    {
+      "id": "handler_handler",
+      "label": "Handler",
+      "degree": 6
+    },
+    {
+      "id": "internal_handler_handler_jsonresponse",
+      "label": "jsonResponse()",
+      "degree": 5
+    },
+    {
+      "id": "puzzle_puzzle",
+      "label": "Puzzle",
+      "degree": 5
+    },
+    {
+      "id": "internal_handler_handler_new",
+      "label": "New()",
+      "degree": 4
+    },
+    {
+      "id": "cmd_lambda_main_main",
+      "label": "main()",
+      "degree": 3
+    },
+    {
+      "id": "internal_puzzle_cipher_buildmapping",
+      "label": "buildMapping()",
+      "degree": 3
+    },
+    {
+      "id": "internal_puzzle_cipher_pickrevealed",
+      "label": "pickRevealed()",
+      "degree": 3
+    }
+  ],
+  "surprises": [
+    {
+      "source": "main()",
+      "target": "New()",
+      "source_files": [
+        "cmd/lambda/main.go",
+        "internal/handler/handler.go"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "main()",
+      "target": "NewGenerator()",
+      "source_files": [
+        "cmd/lambda/main.go",
+        "internal/puzzle/generator.go"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "TestNoSelfMapping()",
+      "target": "buildMapping()",
+      "source_files": [
+        "internal/puzzle/cipher_test.go",
+        "internal/puzzle/cipher.go"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "TestDifficultyRevealCount()",
+      "target": "Encode()",
+      "source_files": [
+        "internal/puzzle/cipher_test.go",
+        "internal/puzzle/cipher.go"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "TestEncodeDecodesCorrectly()",
+      "target": "Encode()",
+      "source_files": [
+        "internal/puzzle/cipher_test.go",
+        "internal/puzzle/cipher.go"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

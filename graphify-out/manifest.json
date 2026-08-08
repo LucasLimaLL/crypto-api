@@ -1,0 +1,42 @@
+{
+  "cmd/lambda/main.go": {
+    "mtime": 1784897190.7569995,
+    "ast_hash": "a00d12d29f90f740fe34573988c5f5e3",
+    "semantic_hash": "a00d12d29f90f740fe34573988c5f5e3"
+  },
+  "go.mod": {
+    "mtime": 1784897256.2414038,
+    "ast_hash": "a59a043eae6aaccc8e9ce54f83ef7860",
+    "semantic_hash": "a59a043eae6aaccc8e9ce54f83ef7860"
+  },
+  "internal/handler/handler.go": {
+    "mtime": 1784897361.8481567,
+    "ast_hash": "55153a529c0df7269b791a615aa29c4a",
+    "semantic_hash": "55153a529c0df7269b791a615aa29c4a"
+  },
+  "internal/handler/types.go": {
+    "mtime": 1784897347.573062,
+    "ast_hash": "190f607f10c201801211aa5ba7ce690b",
+    "semantic_hash": "190f607f10c201801211aa5ba7ce690b"
+  },
+  "internal/puzzle/cipher.go": {
+    "mtime": 1784897130.6359205,
+    "ast_hash": "573e059d12d6e3dae19fd146385ad49d",
+    "semantic_hash": "573e059d12d6e3dae19fd146385ad49d"
+  },
+  "internal/puzzle/cipher_test.go": {
+    "mtime": 1784897384.957993,
+    "ast_hash": "5719735e9ed89cf3788d8403dbe95dd5",
+    "semantic_hash": "5719735e9ed89cf3788d8403dbe95dd5"
+  },
+  "internal/puzzle/generator.go": {
+    "mtime": 1784897325.0325792,
+    "ast_hash": "228fd7444c85eecb512184057b37a204",
+    "semantic_hash": "228fd7444c85eecb512184057b37a204"
+  },
+  "internal/puzzle/model.go": {
+    "mtime": 1784897113.6668937,
+    "ast_hash": "b018038a3cd11f9076a440a92483598c",
+    "semantic_hash": "b018038a3cd11f9076a440a92483598c"
+  }
+}

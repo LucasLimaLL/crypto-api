@@ -1,0 +1,8 @@
+bootstrap
+function.zip
+*.exe
+.env
+
+# Graphify
+graphify-out/cost.json
+graphify-out/cache/
